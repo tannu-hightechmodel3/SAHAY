@@ -100,6 +100,6 @@ This MVP is **Hackathon-Ready** with:
 ---
 
 ## 📞 Support & Community
-**Developer**: Lakshanya (lakshanya15c@gmail.com)  
+**Developer**: TANNU (tannuhightechtht27@gmail.com) 
 **License**: MIT License  
-**GitHub**: [https://github.com/lakshanya-15/sahay](https://github.com/lakshanya-15/sahay)
+**GitHub**:
